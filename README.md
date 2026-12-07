@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | v.kaviarasu| **Reg. No.:** |212225230132 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |3.12.2026 | **Batch / Section:** | |
 
 ---
 
